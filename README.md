@@ -23,6 +23,4 @@ The system evaluates passwords based on:
 - HTML / CSS
 - JavaScript (optional for real-time checking)
 
-## ▶️ How to Run the Project
 
-1. Clone the repository:
